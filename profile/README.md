@@ -19,9 +19,9 @@ Asgard 是一個企業級 AI 平台,以四個源自北歐神話的產品線構�
 
 | Product | English | 繁體中文 |
 |---|---|---|
-| **[Mimir](https://asgard-ai.com/products/mimir)** | Data Intelligence Engine — generative insight that defines optimal decisions | 智慧決策核心 — 資料洞察與智慧決策 |
-| **[Sindri](https://asgard-ai.com/products/sindri)** | Agent Execution Hub — multi-agent automation for the digital workforce | AI 原生執行引擎 — 多 Agent 自動化執行 |
-| **[Odin](https://asgard-ai.com/products/odin)** | AI Workflow Orchestration — no-code AI enablement platform | AI 賦能控制台 — 零程式碼 AI 工作流編排 |
+| **[Mimir](https://asgard-ai.com/products/enterprise/mimir)** | Data Intelligence Engine — generative insight that defines optimal decisions | 智慧決策核心 — 資料洞察與智慧決策 |
+| **[Sindri](https://asgard-ai.com/products/enterprise/sindri)** | Agent Execution Hub — multi-agent automation for the digital workforce | AI 原生執行引擎 — 多 Agent 自動化執行 |
+| **[Odin](https://asgard-ai.com/products/enterprise/odin)** | AI Workflow Orchestration — no-code AI enablement platform | AI 賦能控制台 — 零程式碼 AI 工作流編排 |
 | **[Heimdall](https://asgard-ai.com/products/heimdall)** | Media & PR AI — comprehensive media scanning and sentiment analysis | 媒體與公關 AI — 守護品牌的每一道光 |
 
 → Learn more at **[asgard-ai.com](https://asgard-ai.com)**
